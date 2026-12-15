@@ -1,0 +1,4 @@
+horario;acao;parametro;resultado
+2026-12-14 21:03:25.691;Conectar;-;confirmada (modo SDK ativo)
+2026-12-14 21:03:25.691;Consultar bateria;-;29%
+2026-12-14 21:03:25.691;Verificar missão;mínimo 30%;RECUSADA: bateria em 29% está abaixo do mínimo de 30%

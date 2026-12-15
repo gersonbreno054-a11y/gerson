@@ -1,0 +1,10 @@
+horario;acao;parametro;resultado
+2026-12-14 21:03:25.742;Conectar;-;confirmada (modo SDK ativo)
+2026-12-14 21:03:25.743;Consultar bateria;-;75%
+2026-12-14 21:03:25.743;Verificar missão;mínimo 30%;autorizada com 75% de bateria
+2026-12-14 21:03:25.744;Decolar;-;confirmada
+2026-12-14 21:03:25.746;Avançar;100 cm;confirmada
+2026-12-14 21:03:25.747;Girar à direita;90°;confirmada
+2026-12-14 21:03:26.249;Avançar;60 cm;NÃO CONFIRMADA: sem resposta ao comando "forward 60" em 500 ms, o comando pode ter sido perdido ou executado sem confirmação
+2026-12-14 21:03:26.249;Percurso;-;interrompido, a ação não será repetida automaticamente
+2026-12-14 21:03:26.251;Pousar (após falha);-;pouso confirmado
